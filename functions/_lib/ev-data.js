@@ -8,10 +8,10 @@
  * startPct/endPct are null where the log does not record battery percentages
  * (all October sessions log charger times instead; 2026-09-28 records neither).
  * Regenerate this module whenever a new session is reported.
- * Latest: session 24 (2026-11-22, 47.60 kWh metered). */
+ * Latest: session 26 (2026-11-27, 30.90 kWh metered). */
 
 export const EV_DATA = {
-  updatedAt: "2026-11-23",
+  updatedAt: "2026-11-30",
   ratePerKwh: 0.24,
   currency: "USD",
   dashboardUrl: "https://truongid.com/ev-t8k2x7m4q9/",
@@ -39,13 +39,15 @@ export const EV_DATA = {
     { date: "2026-11-11", startPct: null, endPct: null, kwh: 41.40, cost: 9.94 },
     { date: "2026-11-15", startPct: null, endPct: null, kwh: 75.20, cost: 18.05 },
     { date: "2026-11-18", startPct: null, endPct: null, kwh: 70.40, cost: 16.90 },
-    { date: "2026-11-22", startPct: null, endPct: null, kwh: 47.60, cost: 11.42 }
+    { date: "2026-11-22", startPct: null, endPct: null, kwh: 47.60, cost: 11.42 },
+    { date: "2026-11-26", startPct: null, endPct: null, kwh: 32.20, cost: 7.73 },
+    { date: "2026-11-27", startPct: null, endPct: null, kwh: 30.90, cost: 7.42 }
   ],
   totals: {
     september: { kwh: 165.20, cost: 39.65, sessions: 4 },
     october: { kwh: 570.00, cost: 136.82, sessions: 13 },
-    november: { kwh: 406.50, cost: 97.56, sessions: 7 },
-    allTime: { kwh: 1141.70, cost: 274.03, sessions: 24 }
+    november: { kwh: 469.60, cost: 112.71, sessions: 9 },
+    allTime: { kwh: 1204.80, cost: 289.18, sessions: 26 }
   },
-  currentWeek: { isoWeek: "2026-W48", kwh: 0, cost: 0, sessions: 0 }
+  currentWeek: { isoWeek: "2026-W49", kwh: 0, cost: 0, sessions: 0 }
 };
